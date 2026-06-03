@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Sudoku_Trial")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+08bd7acd6d5a40dd2a663617e7439dd254263867")]
 [assembly: System.Reflection.AssemblyProductAttribute("Sudoku_Trial")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Sudoku_Trial")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

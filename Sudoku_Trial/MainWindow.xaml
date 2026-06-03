@@ -1,12 +1,92 @@
 ﻿<Window x:Class="Sudoku_Trial.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:Sudoku_Trial"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
-    <Grid>
+        Title="Sudoku" Height="620" Width="720"
+        WindowStartupLocation="CenterScreen"
+        Background="#1e1e2e">
+    <Window.Resources>
+        <Style x:Key="NumpadButton" TargetType="Button">
+            <Setter Property="Width" Value="40"/>
+            <Setter Property="Height" Value="40"/>
+            <Setter Property="Margin" Value="2"/>
+            <Setter Property="Background" Value="#313244"/>
+            <Setter Property="Foreground" Value="#cdd6f4"/>
+            <Setter Property="FontSize" Value="16"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Cursor" Value="Hand"/>
+        </Style>
+    </Window.Resources>
 
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="160"/>
+        </Grid.ColumnDefinitions>
+
+        <!-- Title -->
+        <TextBlock Grid.Row="0" Grid.ColumnSpan="2"
+                   Text="SUDOKU" Foreground="White" FontSize="28"
+                   FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,16"/>
+
+        <!-- Sudoku Grid -->
+        <Border Grid.Row="1" Grid.Column="0"
+                BorderBrush="#89b4fa" BorderThickness="2"
+                HorizontalAlignment="Center" VerticalAlignment="Center">
+            <Grid x:Name="SudokuGrid" Width="405" Height="405"/>
+        </Border>
+
+        <!-- Right Panel -->
+        <StackPanel Grid.Row="1" Grid.Column="1"
+                    VerticalAlignment="Center" Margin="16,0,0,0">
+
+            <!-- Numpad -->
+            <TextBlock Text="Select Number" Foreground="#cdd6f4"
+                       FontSize="12" HorizontalAlignment="Center" Margin="0,0,0,8"/>
+            <UniformGrid Rows="3" Columns="3" Width="135" HorizontalAlignment="Center">
+                <Button Content="1" Click="Num1_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="2" Click="Num2_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="3" Click="Num3_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="4" Click="Num4_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="5" Click="Num5_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="6" Click="Num6_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="7" Click="Num7_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="8" Click="Num8_Click" Style="{StaticResource NumpadButton}"/>
+                <Button Content="9" Click="Num9_Click" Style="{StaticResource NumpadButton}"/>
+            </UniformGrid>
+
+            <!-- Erase Button -->
+            <Button Content="⌫  Erase" Width="135" Height="36"
+                    Margin="0,10,0,0" Click="Erase_Click"
+                    Background="#f38ba8" Foreground="#1e1e2e"
+                    FontWeight="Bold" FontSize="13" Cursor="Hand"/>
+
+            <!-- Hint Button -->
+            <Button Content="💡  Hint" Width="135" Height="36"
+                    Margin="0,8,0,0" Click="Hint_Click"
+                    Background="#fab387" Foreground="#1e1e2e"
+                    FontWeight="Bold" FontSize="13" Cursor="Hand"/>
+
+            <!-- Solve Button -->
+            <Button Content="✔  Solve" Width="135" Height="36"
+                    Margin="0,8,0,0" Click="Solve_Click"
+                    Background="#a6e3a1" Foreground="#1e1e2e"
+                    FontWeight="Bold" FontSize="13" Cursor="Hand"/>
+        </StackPanel>
+
+        <!-- Bottom Bar -->
+        <StackPanel Grid.Row="2" Grid.Column="0" Grid.ColumnSpan="2"
+                    Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,16,0,0">
+            <Button Content="New Game" Width="120" Height="38" Margin="8,0"
+                    Click="NewGame_Click"
+                    Background="#89b4fa" Foreground="#1e1e2e"
+                    FontWeight="Bold" FontSize="13" Cursor="Hand"/>
+        </StackPanel>
     </Grid>
+
+    
 </Window>

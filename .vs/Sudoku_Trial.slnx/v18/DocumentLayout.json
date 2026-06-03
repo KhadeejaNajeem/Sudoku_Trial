@@ -9,6 +9,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{1E54B546-F641-4B41-9473-137A71429D60}|Sudoku_Trial\\Sudoku_Trial.csproj|e:\\sudoku_trial\\sudoku_trial\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{1E54B546-F641-4B41-9473-137A71429D60}|Sudoku_Trial\\Sudoku_Trial.csproj|solutionrelative:sudoku_trial\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1E54B546-F641-4B41-9473-137A71429D60}|Sudoku_Trial\\Sudoku_Trial.csproj|e:\\sudoku_trial\\sudoku_trial\\sudoku board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1E54B546-F641-4B41-9473-137A71429D60}|Sudoku_Trial\\Sudoku_Trial.csproj|solutionrelative:sudoku_trial\\sudoku board.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -18,8 +22,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Sudoku Board.cs",
+              "DocumentMoniker": "E:\\Sudoku_Trial\\Sudoku_Trial\\Sudoku Board.cs",
+              "RelativeDocumentMoniker": "Sudoku_Trial\\Sudoku Board.cs",
+              "ToolTip": "E:\\Sudoku_Trial\\Sudoku_Trial\\Sudoku Board.cs",
+              "RelativeToolTip": "Sudoku_Trial\\Sudoku Board.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAKwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-03T12:23:49.911Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -40,7 +57,7 @@
               "RelativeDocumentMoniker": "Sudoku_Trial\\MainWindow.xaml.cs",
               "ToolTip": "E:\\Sudoku_Trial\\Sudoku_Trial\\MainWindow.xaml.cs",
               "RelativeToolTip": "Sudoku_Trial\\MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAALMAAAAAAAAAAAAAwL0AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-02T18:06:07.472Z",
               "EditorCaption": ""
